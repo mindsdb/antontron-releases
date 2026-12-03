@@ -1,9 +1,9 @@
 {
-  "version": "2.26.12.1.1",
-  "url": "https://github.com/mindsdb/antontron-releases/releases/download/ui-v2.26.12.1.1/ui-bundle.tar.gz",
-  "sha256": "81838510f48294290d3c479ea53fbed1e0573c593b34baea7db8c085a424ab2d",
+  "version": "2.26.12.3.1",
+  "url": "https://github.com/mindsdb/antontron-releases/releases/download/ui-v2.26.12.3.1/ui-bundle.tar.gz",
+  "sha256": "cc62f44ae60c337c725f979655c067dbda6bd3e735739a76e3b1c1b326a55452",
   "min_server_version": "0.26.9.27.1",
-  "shellVersion": "2.26.12.1.1",
-  "signed": "eyJraW5kIjoiY293b3JrLXVpLWxhdGVzdCIsInNjaGVtYSI6MSwidmVyc2lvbiI6IjIuMjYuMTIuMS4xIiwic2hhMjU2IjoiODE4Mzg1MTBmNDgyOTQyOTBkM2M0NzllYTUzZmJlZDFlMDU3M2M1OTNiMzRiYWVhN2RiOGMwODVhNDI0YWIyZCIsIm1pblNlcnZlclZlcnNpb24iOiIwLjI2LjkuMjcuMSJ9",
-  "signature": "dTfDp0SfmIJpLxkSX8+d+JQTTC3QM7x7+LpBJJtz2Q6TPSKy1qbLBK5ZxVNhVXSUOiJQ3dFT5fvCgMK5tdkzCw=="
+  "shellVersion": "2.26.12.3.1",
+  "signed": "eyJraW5kIjoiY293b3JrLXVpLWxhdGVzdCIsInNjaGVtYSI6MSwidmVyc2lvbiI6IjIuMjYuMTIuMy4xIiwic2hhMjU2IjoiY2M2MmY0NGFlNjBjMzM3YzcyNWY5Nzk2NTVjMDY3ZGJkYTZiZDNlNzM1NzM5YTc2ZTNiMWMxYjMyNmE1NTQ1MiIsIm1pblNlcnZlclZlcnNpb24iOiIwLjI2LjkuMjcuMSJ9",
+  "signature": "4zsRER9e96F6/sVopewWadsV+nGF+qLC/NOJr+a5Dx9bN7JkD4QyPOlgbOam2688HiE4vMsyV8zC28qiDfc8BA=="
 }
